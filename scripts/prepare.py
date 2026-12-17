@@ -21,7 +21,7 @@ with (folder/'trips.csv').open() as f:
          for d,h,b,z,i,v,n,c,m in csv.reader(f)))
 def verify(ok,reason):
     if not ok:
-        raise SystemExit('FAIL — '+reason)
+        raise SystemExit('FAIL - '+reason)
 n,c,m=db.execute('SELECT sum(trips),sum(cents),sum(miles)/sum(trips) FROM trips').fetchone()
 t=ref['totals'][0]
 verify((n,c,round(m,6))==(t['trips'],t['cents'],t['avg_distance']),'KPIs')
@@ -36,4 +36,4 @@ verify(top==[(x['pickup_zone_id'],x['zone_name'],x['borough'],x['trips']) for x 
 db.commit()
 db.close()
 tmp.replace(folder/'taxi.db')
-print('PASS — SQLite snapshot',n,c,round(m,6))
+print('PASS - SQLite snapshot',n,c,round(m,6))

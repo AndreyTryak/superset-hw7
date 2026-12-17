@@ -52,8 +52,10 @@ with app.app_context():
             obj=model(**where)
             session.add(obj)
         return obj
-    engine=upsert(Database,database_name='HW7 · Cloudberry snapshot')
-    engine.set_sqlalchemy_uri('sqlite:///'+str(ROOT/'taxi.db'))
+    uri='sqlite:///'+str(ROOT/'taxi.db')
+    engine=upsert(Database,sqlalchemy_uri=uri)
+    engine.database_name='HW7 Cloudberry snapshot'
+    engine.set_sqlalchemy_uri(uri)
     engine.expose_in_sqllab=False
     session.flush()
     table=upsert(SqlaTable,database_id=engine.id,table_name='trips')
@@ -88,7 +90,7 @@ with app.app_context():
         children=['MARKDOWN-intro'],meta={'background':'BACKGROUND_TRANSPARENT'})
     layout['MARKDOWN-intro']=dict(id='MARKDOWN-intro',type='MARKDOWN',children=[],
         parents=['ROOT_ID','GRID_ID','ROW-title'],meta=dict(width=12,height=8,
-        code='### Такси Нью-Йорка  ·  Cloudberry  /  HW6  ·  Все даты выборки, включая 13 поездок вне января 2024 года'))
+        code='### Такси Нью-Йорка (Cloudberry, HW6). В выборку входят 13 поездок вне января 2024 года'))
     charts=[]
     for i,(name,kind,width,height,options) in enumerate(defs):
         chart=upsert(Slice,slice_name=name,datasource_id=table.id,datasource_type='table')

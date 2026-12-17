@@ -5,7 +5,7 @@ import tempfile, filecmp, os
 
 def check(ok, message):
     if not ok:
-        raise SystemExit('FAIL — '+message)
+        raise SystemExit('FAIL - '+message)
 
 def sql(name):
     return Path('sql',name+'.sql').read_text().strip()

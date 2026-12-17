@@ -14,7 +14,7 @@ fi
 [[ -z ${HW7_BI_SOCKET:-} ]] || bi+=(-S "$HW7_BI_SOCKET")
 db+=(team22@171.22.73.82)
 bi+=(team@2.59.80.29)
-echo '1/3 · Verify Cloudberry and CSV'
+echo '1/3 - Verify Cloudberry and CSV'
 tar -cf - sql scripts/check.sh scripts/validate.py .gitignore | "${db[@]}" '
   set -e
   umask 077
@@ -22,9 +22,9 @@ tar -cf - sql scripts/check.sh scripts/validate.py .gitignore | "${db[@]}" '
   cd hw7
   tar -xf - --warning=no-unknown-keyword
   bash scripts/check.sh'
-echo '2/3 · Fetch checked aggregate'
+echo '2/3 - Fetch checked aggregate'
 "${db[@]}" 'cd hw7 && tar -cf - results/sql.json .runtime/trips.csv' | tar -xf -
-echo '3/3 · Build Superset on team-22-en'
+echo '3/3 - Build Superset on team-22-en'
 tar -cf - scripts sql requirements.lock .gitignore results/sql.json .runtime/trips.csv | "${bi[@]}" '
   set -e
   umask 077

@@ -17,5 +17,5 @@ charts=get('/dashboard/user22-nyc-taxi/charts')
 f=json.loads(d['json_metadata'])['native_filter_configuration']
 if not (d['published'] and d['dashboard_title']=='user22' and d['id']==ids['dashboard']
         and sorted(c['id'] for c in charts)==sorted(ids['charts']) and len(charts)==7 and len(f)==2):
-    raise SystemExit('FAIL — dashboard metadata')
-print('PASS — published user22, 7 charts, 2 filters')
+    raise SystemExit('FAIL - dashboard metadata')
+print('PASS - published user22, 7 charts, 2 filters')
