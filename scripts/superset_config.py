@@ -1,0 +1,14 @@
+import os
+from pathlib import Path
+base=Path(os.environ['SUPERSET_HOME'])
+SECRET_KEY=(base/'secret').read_text().strip()
+SQLALCHEMY_DATABASE_URI='sqlite:///'+str(base/'metadata.db')
+SQLALCHEMY_TRACK_MODIFICATIONS=False
+WTF_CSRF_ENABLED=True
+ENABLE_PROXY_FIX=False
+TALISMAN_ENABLED=False
+SESSION_COOKIE_HTTPONLY=True
+SESSION_COOKIE_SAMESITE='Lax'
+SESSION_COOKIE_NAME='hw7_team22'
+ROW_LIMIT=10000
+FEATURE_FLAGS={'DASHBOARD_CROSS_FILTERS':True}

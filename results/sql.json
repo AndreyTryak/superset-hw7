@@ -1,0 +1,326 @@
+{
+  "db": [
+    {
+      "version": "PostgreSQL 14.10 (Apache Cloudberry 2.2.0-incubating build 13d3c58eaa0) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, 64-bit compiled on Nov  3 2026 15:36:21",
+      "fact_key": "DISTRIBUTED BY (pickup_zone_id)",
+      "zone_key": "DISTRIBUTED BY (location_id)",
+      "fact_bytes": 7929856,
+      "daily_bytes": 163840,
+      "current_user": "team22",
+      "current_database": "idp"
+    }
+  ],
+  "segments": [
+    {
+      "trips": 45385,
+      "segment": 0
+    },
+    {
+      "trips": 54615,
+      "segment": 1
+    }
+  ],
+  "totals": [
+    {
+      "cents": 300438042,
+      "trips": 100000,
+      "zones": 226,
+      "negatives": 1586,
+      "outside_jan": 13,
+      "avg_distance": 4.204318
+    }
+  ],
+  "join": [
+    {
+      "matches": 100000,
+      "missing": 0
+    }
+  ],
+  "daily_check": [
+    {
+      "differences": 0
+    }
+  ],
+  "boroughs": [
+    {
+      "cents": 199791731,
+      "trips": 84717,
+      "borough": "Manhattan",
+      "avg_distance": 2.803
+    },
+    {
+      "cents": 93512550,
+      "trips": 13464,
+      "borough": "Queens",
+      "avg_distance": 12.8787
+    },
+    {
+      "cents": 3532908,
+      "trips": 1087,
+      "borough": "Brooklyn",
+      "avg_distance": 5.9545
+    },
+    {
+      "cents": 2465320,
+      "trips": 508,
+      "borough": "Unknown",
+      "avg_distance": 3.3636
+    },
+    {
+      "cents": 820123,
+      "trips": 191,
+      "borough": "Bronx",
+      "avg_distance": 7.1041
+    },
+    {
+      "cents": 280386,
+      "trips": 29,
+      "borough": "EWR",
+      "avg_distance": 0.5907
+    },
+    {
+      "cents": 35024,
+      "trips": 4,
+      "borough": "Staten Island",
+      "avg_distance": 4.55
+    }
+  ],
+  "zones": [
+    {
+      "trips": 8035,
+      "borough": "Queens",
+      "zone_name": "JFK Airport",
+      "pickup_zone_id": 132
+    },
+    {
+      "trips": 4302,
+      "borough": "Manhattan",
+      "zone_name": "Penn Station/Madison Sq West",
+      "pickup_zone_id": 186
+    },
+    {
+      "trips": 4073,
+      "borough": "Manhattan",
+      "zone_name": "Midtown Center",
+      "pickup_zone_id": 161
+    },
+    {
+      "trips": 3879,
+      "borough": "Queens",
+      "zone_name": "LaGuardia Airport",
+      "pickup_zone_id": 138
+    },
+    {
+      "trips": 3360,
+      "borough": "Manhattan",
+      "zone_name": "Upper East Side South",
+      "pickup_zone_id": 237
+    },
+    {
+      "trips": 3345,
+      "borough": "Manhattan",
+      "zone_name": "Midtown East",
+      "pickup_zone_id": 162
+    },
+    {
+      "trips": 3104,
+      "borough": "Manhattan",
+      "zone_name": "Clinton East",
+      "pickup_zone_id": 48
+    },
+    {
+      "trips": 3093,
+      "borough": "Manhattan",
+      "zone_name": "Upper East Side North",
+      "pickup_zone_id": 236
+    },
+    {
+      "trips": 3057,
+      "borough": "Manhattan",
+      "zone_name": "Times Sq/Theatre District",
+      "pickup_zone_id": 230
+    },
+    {
+      "trips": 2945,
+      "borough": "Manhattan",
+      "zone_name": "Murray Hill",
+      "pickup_zone_id": 170
+    }
+  ],
+  "vendors": [
+    {
+      "cents": 64986692,
+      "trips": 22872,
+      "vendor": "1"
+    },
+    {
+      "cents": 235451350,
+      "trips": 77128,
+      "vendor": "2"
+    }
+  ],
+  "hours": [
+    {
+      "cents": 18309658,
+      "trips": 6461,
+      "pickup_hour": 0
+    },
+    {
+      "cents": 16461964,
+      "trips": 6160,
+      "pickup_hour": 1
+    },
+    {
+      "cents": 15118667,
+      "trips": 5724,
+      "pickup_hour": 2
+    },
+    {
+      "cents": 11083364,
+      "trips": 4162,
+      "pickup_hour": 3
+    },
+    {
+      "cents": 6617615,
+      "trips": 2374,
+      "pickup_hour": 4
+    },
+    {
+      "cents": 5838785,
+      "trips": 1666,
+      "pickup_hour": 5
+    },
+    {
+      "cents": 8081982,
+      "trips": 2220,
+      "pickup_hour": 6
+    },
+    {
+      "cents": 12168448,
+      "trips": 3609,
+      "pickup_hour": 7
+    },
+    {
+      "cents": 13525429,
+      "trips": 4422,
+      "pickup_hour": 8
+    },
+    {
+      "cents": 15253921,
+      "trips": 5158,
+      "pickup_hour": 9
+    },
+    {
+      "cents": 17770611,
+      "trips": 6103,
+      "pickup_hour": 10
+    },
+    {
+      "cents": 19171368,
+      "trips": 7006,
+      "pickup_hour": 11
+    },
+    {
+      "cents": 21660292,
+      "trips": 7708,
+      "pickup_hour": 12
+    },
+    {
+      "cents": 18135949,
+      "trips": 6327,
+      "pickup_hour": 13
+    },
+    {
+      "cents": 11805682,
+      "trips": 3827,
+      "pickup_hour": 14
+    },
+    {
+      "cents": 12585229,
+      "trips": 3970,
+      "pickup_hour": 15
+    },
+    {
+      "cents": 13552682,
+      "trips": 4149,
+      "pickup_hour": 16
+    },
+    {
+      "cents": 11370487,
+      "trips": 3663,
+      "pickup_hour": 17
+    },
+    {
+      "cents": 10800752,
+      "trips": 3481,
+      "pickup_hour": 18
+    },
+    {
+      "cents": 10277184,
+      "trips": 3180,
+      "pickup_hour": 19
+    },
+    {
+      "cents": 9019538,
+      "trips": 2742,
+      "pickup_hour": 20
+    },
+    {
+      "cents": 7637047,
+      "trips": 2315,
+      "pickup_hour": 21
+    },
+    {
+      "cents": 8094542,
+      "trips": 2105,
+      "pickup_hour": 22
+    },
+    {
+      "cents": 6096846,
+      "trips": 1468,
+      "pickup_hour": 23
+    }
+  ],
+  "days": [
+    {
+      "cents": 0,
+      "pickup_day": "2002-12-31",
+      "trip_count": 2,
+      "avg_distance": 0.63
+    },
+    {
+      "cents": 940,
+      "pickup_day": "2009-01-01",
+      "trip_count": 1,
+      "avg_distance": 0.46
+    },
+    {
+      "cents": 22462,
+      "pickup_day": "2023-12-31",
+      "trip_count": 10,
+      "avg_distance": 2.601
+    },
+    {
+      "cents": 214272165,
+      "pickup_day": "2024-01-01",
+      "trip_count": 70495,
+      "avg_distance": 4.226508
+    },
+    {
+      "cents": 86140675,
+      "pickup_day": "2024-01-02",
+      "trip_count": 29491,
+      "avg_distance": 4.152281
+    },
+    {
+      "cents": 1800,
+      "pickup_day": "2024-01-03",
+      "trip_count": 1,
+      "avg_distance": 1.41
+    }
+  ],
+  "source": {
+    "rows": 100000,
+    "bytes": 7063247
+  }
+}

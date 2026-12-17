@@ -1,0 +1,219 @@
+{
+  "1": [
+    {
+      "Поездки": 100000
+    }
+  ],
+  "2": [
+    {
+      "Сумма, $": 3004380.42
+    }
+  ],
+  "3": [
+    {
+      "Средняя дистанция": 4.2043178
+    }
+  ],
+  "4": [
+    {
+      "hour_label": "00",
+      "Поездки": 6461
+    },
+    {
+      "hour_label": "01",
+      "Поездки": 6160
+    },
+    {
+      "hour_label": "02",
+      "Поездки": 5724
+    },
+    {
+      "hour_label": "03",
+      "Поездки": 4162
+    },
+    {
+      "hour_label": "04",
+      "Поездки": 2374
+    },
+    {
+      "hour_label": "05",
+      "Поездки": 1666
+    },
+    {
+      "hour_label": "06",
+      "Поездки": 2220
+    },
+    {
+      "hour_label": "07",
+      "Поездки": 3609
+    },
+    {
+      "hour_label": "08",
+      "Поездки": 4422
+    },
+    {
+      "hour_label": "09",
+      "Поездки": 5158
+    },
+    {
+      "hour_label": "10",
+      "Поездки": 6103
+    },
+    {
+      "hour_label": "11",
+      "Поездки": 7006
+    },
+    {
+      "hour_label": "12",
+      "Поездки": 7708
+    },
+    {
+      "hour_label": "13",
+      "Поездки": 6327
+    },
+    {
+      "hour_label": "14",
+      "Поездки": 3827
+    },
+    {
+      "hour_label": "15",
+      "Поездки": 3970
+    },
+    {
+      "hour_label": "16",
+      "Поездки": 4149
+    },
+    {
+      "hour_label": "17",
+      "Поездки": 3663
+    },
+    {
+      "hour_label": "18",
+      "Поездки": 3481
+    },
+    {
+      "hour_label": "19",
+      "Поездки": 3180
+    },
+    {
+      "hour_label": "20",
+      "Поездки": 2742
+    },
+    {
+      "hour_label": "21",
+      "Поездки": 2315
+    },
+    {
+      "hour_label": "22",
+      "Поездки": 2105
+    },
+    {
+      "hour_label": "23",
+      "Поездки": 1468
+    }
+  ],
+  "5": [
+    {
+      "vendor": "2",
+      "Поездки": 77128,
+      "Поездки__contribution": 0.77128
+    },
+    {
+      "vendor": "1",
+      "Поездки": 22872,
+      "Поездки__contribution": 0.22872
+    }
+  ],
+  "6": [
+    {
+      "borough": "Bronx",
+      "Сумма, $": 8201.23
+    },
+    {
+      "borough": "Brooklyn",
+      "Сумма, $": 35329.08
+    },
+    {
+      "borough": "EWR",
+      "Сумма, $": 2803.86
+    },
+    {
+      "borough": "Manhattan",
+      "Сумма, $": 1997917.31
+    },
+    {
+      "borough": "Queens",
+      "Сумма, $": 935125.5
+    },
+    {
+      "borough": "Staten Island",
+      "Сумма, $": 350.24
+    },
+    {
+      "borough": "Unknown",
+      "Сумма, $": 24653.2
+    }
+  ],
+  "7": [
+    {
+      "zone_name": "JFK Airport",
+      "borough": "Queens",
+      "zone_id": 132,
+      "Поездки": 8035
+    },
+    {
+      "zone_name": "Penn Station/Madison Sq West",
+      "borough": "Manhattan",
+      "zone_id": 186,
+      "Поездки": 4302
+    },
+    {
+      "zone_name": "Midtown Center",
+      "borough": "Manhattan",
+      "zone_id": 161,
+      "Поездки": 4073
+    },
+    {
+      "zone_name": "LaGuardia Airport",
+      "borough": "Queens",
+      "zone_id": 138,
+      "Поездки": 3879
+    },
+    {
+      "zone_name": "Upper East Side South",
+      "borough": "Manhattan",
+      "zone_id": 237,
+      "Поездки": 3360
+    },
+    {
+      "zone_name": "Midtown East",
+      "borough": "Manhattan",
+      "zone_id": 162,
+      "Поездки": 3345
+    },
+    {
+      "zone_name": "Clinton East",
+      "borough": "Manhattan",
+      "zone_id": 48,
+      "Поездки": 3104
+    },
+    {
+      "zone_name": "Upper East Side North",
+      "borough": "Manhattan",
+      "zone_id": 236,
+      "Поездки": 3093
+    },
+    {
+      "zone_name": "Times Sq/Theatre District",
+      "borough": "Manhattan",
+      "zone_id": 230,
+      "Поездки": 3057
+    },
+    {
+      "zone_name": "Murray Hill",
+      "borough": "Manhattan",
+      "zone_id": 170,
+      "Поездки": 2945
+    }
+  ]
+}

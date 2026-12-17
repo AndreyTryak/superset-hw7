@@ -1,0 +1,10 @@
+.runtime/
+.venv/
+__pycache__/
+.env*
+*.key
+*.pem
+*.db*
+*.log
+*.csv
+.DS_Store
